@@ -15,3 +15,6 @@
 
 ## [1.0.1] - 2026-04-17
 - Changed plugin icon
+
+## [1.0.2] - 2026-04-21
+- Changed description

@@ -5,16 +5,14 @@
 [![Downloads](https://img.shields.io/jetbrains/plugin/d/MARKETPLACE_ID.svg)](https://plugins.jetbrains.com/plugin/31287)
 
 <!-- Plugin description -->
-[OceanBase](https://www.oceanbase.com/) JDBC driver plugin for DataGrip and other JetBrains IDEs with database support.
+Bundles and automatically installs the **OceanBase JDBC driver** into JetBrains DataGrip and other IntelliJ-based IDEs.
 
-Adds **OceanBase** as a native data source, so you can browse schemas, run queries, and manage data directly from your IDE — with no manual driver download required.
+OceanBase is a distributed relational database management system developed by Ant Group, compatible with MySQL. This plugin ships the driver JAR files directly — no manual download or configuration is required. The driver is installed automatically on IDE startup and is immediately available for use in database connections.
 
-**Features:**
-- OceanBase appears in the *New Data Source* dialog alongside other built-in databases
-- Driver JAR bundled inside the plugin — works fully offline
-- Supports OceanBase Connector/J versions 2.4.14, 2.4.15, 2.4.16, and 2.4.17
-- Native `jdbc:oceanbase://` URL scheme; default port 2881
-- Load balance connection template for multi-host HA setups
+**Bundled driver versions:** 2.4.14, 2.4.15, 2.4.16, 2.4.17
+
+**Connection URL format:**
+`jdbc:oceanbase://<host>:<port>/<database>`
 <!-- Plugin description end -->
 
 ## Installation
